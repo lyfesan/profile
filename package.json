@@ -1,0 +1,20 @@
+{
+  "name": "profile",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "bunx --bun vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "~7.0.2",
+    "vite": "^8.3.6"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "daisyui": "^5.8.2",
+    "tailwindcss": "^4.3.5"
+  }
+}
