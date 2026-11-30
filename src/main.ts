@@ -1,5 +1,5 @@
 import './style.css'
-import lyfetoolsImg from './assets/lyfetools.png'
+import lyfetoolsImg from './assets/lyfetools.webp'
 import profilePhoto from './assets/profile-photo.webp'
 import personalityInterpretImg from './assets/personality-prediction.webp'
 
