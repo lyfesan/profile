@@ -81,7 +81,7 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
     Explore My Projects
   </div>
   <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 w-full max-w-4xl mx-auto gap-5 mt-5">
-    <div class="card w-full max-w-xl bg-base-100 border border-base-300 shadow-sm overflow-hidden">
+    <div id="lyfetools-card" class="card w-full max-w-xl bg-base-100 border border-base-300 shadow-sm overflow-hidden">
       <figure class="border-b border-base-300 bg-base-200">
         <img
           src="${lyfetoolsImg}"
@@ -129,7 +129,7 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
       </div>
     </div>
 
-    <div class="card w-full max-w-xl bg-base-100 border border-base-300 shadow-sm overflow-hidden">
+    <div id="personality-interpretation-card" class="card w-full max-w-xl bg-base-100 border border-base-300 shadow-sm overflow-hidden">
       <figure class="border-b border-base-300 bg-base-200">
         <img
           src="${personalityInterpretImg}"
