@@ -2,6 +2,7 @@ import './style.css'
 import lyfetoolsImg from './assets/lyfetools.webp'
 import profilePhoto from './assets/profile-photo.webp'
 import personalityInterpretImg from './assets/personality-prediction.webp'
+import moneysenseImg from './assets/money_sense.webp'
 
 document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
 <section id="profile" p-5>
@@ -186,6 +187,41 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
               <path fill-rule="evenodd" d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0z"/>
             </svg>
           </a>
+        </div>
+      </div>
+    </div>
+
+    <div id="moneysense-card" class="card w-full max-w-xl bg-base-100 border border-base-300 shadow-sm overflow-hidden">
+      <figure class="border-b border-base-300 bg-base-200">
+        <img
+          src="${moneysenseImg}"
+          alt="MoneySense mobile app preview"
+          class="w-full h-auto object-cover"
+        />
+      </figure>
+      <div class="card-body text-left gap-3">
+        <div class="flex items-center justify-between gap-2">
+          <h2 class="card-title text-lg font-bold">MoneySense</h2>
+        </div>
+
+        <p class="text-sm text-base-content/80 leading-relaxed">
+          A mobile financial management application that helps record and monitor daily expenses.
+        </p>
+
+        <div class="card-actions justify-end items-center pt-1">
+          <a
+            href="https://github.com/lyfesan/MoneySense"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="MoneySense on GitHub"
+            data-tip="View Github repository"
+            class="tooltip tooltip-left btn btn-circle btn-ghost btn-md"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-github" viewBox="0 0 16 16" aria-hidden="true">
+              <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/>
+            </svg>
+          </a>
+
         </div>
       </div>
     </div>
